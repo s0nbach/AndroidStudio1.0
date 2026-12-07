@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <path
+        android:fillColor="#DCFCE7"
+        android:pathData="M36,6A30,30 0,1 1,6,36A30,30 0,0 1,36,6Z" />
+    <!-- Đồng hồ đúng hạn -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M36,15A21,21 0,1 1,15,36A21,21 0,0 1,36,15Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,19A17,17 0,1 1,19,36A17,17 0,0 1,36,19Z" />
+    <!-- Dấu tích hoàn thành -->
+    <path
+        android:fillColor="#166534"
+        android:pathData="M33.5,43.5L26.5,36.5L29,34L33.5,38.5L43.5,28.5L46,31L33.5,43.5Z" />
+</vector>

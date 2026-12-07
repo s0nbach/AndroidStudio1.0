@@ -1,3 +1,67 @@
 <resources>
-    <string name="app_name">AndroidStudio1.0</string>
+    <string name="app_name">Thư viện mini</string>
+    <string name="app_subtitle">Thư viện Khoa Công nghệ thông tin</string>
+
+    <!-- Menu dùng chung (Mục 3.2.1) -->
+    <string name="menu_books">Sách</string>
+    <string name="menu_readers">Độc giả</string>
+    <string name="menu_borrow">Mượn sách</string>
+    <string name="menu_open_loans">Phiếu mở</string>
+    <string name="menu_overdue">Quá hạn</string>
+    <string name="menu_logout">Đăng xuất</string>
+    <string name="menu_system_status">Tình trạng &amp; Sao lưu</string>
+
+    <!-- MH-01: Đăng nhập -->
+    <string name="login_title">Đăng nhập Thủ thư</string>
+    <string name="login_username">Tên đăng nhập</string>
+    <string name="login_password">Mật khẩu</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="login_create_librarian">Tạo tài khoản thủ thư</string>
+    <string name="login_default_hint">Tài khoản mặc định lần đầu: thuthu / Thuvien@2026</string>
+
+    <!-- MH-02 & MH-03: Sách -->
+    <string name="books_search_hint">Tìm theo tên sách hoặc tác giả…</string>
+    <string name="books_search_btn">Tìm</string>
+    <string name="books_add_btn">+ Thêm sách</string>
+    <string name="books_empty">Không tìm thấy sách phù hợp</string>
+    <string name="books_edit_btn">Sửa</string>
+    <string name="books_delete_btn">Xoá</string>
+    <string name="books_prev_page">Trước</string>
+    <string name="books_next_page">Sau</string>
+    <string name="book_form_add_title">Thêm đầu sách mới</string>
+    <string name="book_form_edit_title">Cập nhật đầu sách</string>
+    <string name="book_isbn_hint">ISBN (10 hoặc 13 ký tự)</string>
+    <string name="book_title_hint">Tên sách *</string>
+    <string name="book_author_hint">Tác giả *</string>
+    <string name="book_year_hint">Năm xuất bản (tuỳ chọn)</string>
+    <string name="book_copies_hint">Số bản *</string>
+    <string name="btn_save">Lưu</string>
+    <string name="btn_cancel">Huỷ</string>
+
+    <!-- MH-04: Độc giả -->
+    <string name="reader_form_title">Cấp thẻ độc giả mới</string>
+    <string name="reader_name_hint">Họ tên *</string>
+    <string name="reader_email_hint">Email *</string>
+    <string name="reader_phone_hint">Số điện thoại (tuỳ chọn)</string>
+    <string name="reader_consent_text">Độc giả đã được thông báo mục đích xử lý dữ liệu phục vụ mượn – trả và đồng ý theo Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15.</string>
+    <string name="reader_add_btn">Cấp thẻ độc giả</string>
+    <string name="reader_list_title">Danh sách độc giả</string>
+    <string name="reader_empty">Chưa có độc giả nào</string>
+
+    <!-- MH-05: Mượn sách -->
+    <string name="borrow_title">Lập phiếu mượn sách</string>
+    <string name="borrow_select_reader">Chọn độc giả theo mã thẻ</string>
+    <string name="borrow_select_book">Chọn đầu sách còn bản</string>
+    <string name="borrow_confirm_card_title">Xác nhận thông tin phiếu mượn</string>
+    <string name="borrow_save_btn">Lưu phiếu mượn</string>
+    <string name="borrow_no_books">Hiện không có đầu sách nào còn bản để cho mượn</string>
+
+    <!-- MH-06: Phiếu đang mở -->
+    <string name="open_loans_title">Danh sách phiếu đang mở</string>
+    <string name="open_loans_empty">Hiện không có phiếu đang mở</string>
+    <string name="btn_return_book">Trả</string>
+
+    <!-- MH-07: Quá hạn -->
+    <string name="overdue_title">Danh sách phiếu quá hạn</string>
+    <string name="overdue_empty">Không có phiếu quá hạn</string>
 </resources>

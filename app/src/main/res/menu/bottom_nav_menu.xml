@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_books"
+        android:icon="@drawable/ic_nav_books"
+        android:title="@string/menu_books" />
+    <item
+        android:id="@+id/nav_readers"
+        android:icon="@drawable/ic_nav_readers"
+        android:title="@string/menu_readers" />
+    <item
+        android:id="@+id/nav_borrow"
+        android:icon="@drawable/ic_nav_borrow"
+        android:title="@string/menu_borrow" />
+    <item
+        android:id="@+id/nav_open_loans"
+        android:icon="@drawable/ic_nav_open_loans"
+        android:title="@string/menu_open_loans" />
+    <item
+        android:id="@+id/nav_overdue"
+        android:icon="@drawable/ic_nav_overdue"
+        android:title="@string/menu_overdue" />
+</menu>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Giá sách minh hoạ trạng thái trống -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M36,6A30,30 0,1 1,6,36A30,30 0,0 1,36,6Z" />
+    <!-- Thanh kệ sách -->
+    <path
+        android:fillColor="#1A365D"
+        android:pathData="M14,50H58V54H14Z" />
+    <!-- 3 quyển sách trên kệ -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M18,24H27V50H18Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,28H25V31H20Z" />
+    <path
+        android:fillColor="#1A365D"
+        android:pathData="M29,20H39V50H29Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M31,25H37V28H31Z" />
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M41,26L49,24L54,48L46,50Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,30L48,29L48.6,32L43.6,33Z" />
+</vector>
